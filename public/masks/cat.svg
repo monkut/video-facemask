@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Cat ears -->
+  <polygon points="30,80 50,10 70,80" fill="#333" stroke="#000" stroke-width="2"/>
+  <polygon points="130,80 150,10 170,80" fill="#333" stroke="#000" stroke-width="2"/>
+  <polygon points="38,75 50,25 62,75" fill="#ffb6c1"/>
+  <polygon points="138,75 150,25 162,75" fill="#ffb6c1"/>
+  <!-- Cat nose -->
+  <ellipse cx="100" cy="130" rx="12" ry="8" fill="#333"/>
+  <!-- Whiskers -->
+  <line x1="20" y1="120" x2="70" y2="125" stroke="#333" stroke-width="2"/>
+  <line x1="20" y1="135" x2="70" y2="135" stroke="#333" stroke-width="2"/>
+  <line x1="20" y1="150" x2="70" y2="145" stroke="#333" stroke-width="2"/>
+  <line x1="130" y1="125" x2="180" y2="120" stroke="#333" stroke-width="2"/>
+  <line x1="130" y1="135" x2="180" y2="135" stroke="#333" stroke-width="2"/>
+  <line x1="130" y1="145" x2="180" y2="150" stroke="#333" stroke-width="2"/>
+</svg>

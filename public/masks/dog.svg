@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Dog ears (floppy) -->
+  <ellipse cx="25" cy="60" rx="30" ry="50" fill="#8B4513" stroke="#5D3A1A" stroke-width="2"/>
+  <ellipse cx="175" cy="60" rx="30" ry="50" fill="#8B4513" stroke="#5D3A1A" stroke-width="2"/>
+  <!-- Inner ear -->
+  <ellipse cx="25" cy="65" rx="18" ry="35" fill="#D2691E"/>
+  <ellipse cx="175" cy="65" rx="18" ry="35" fill="#D2691E"/>
+  <!-- Dog nose -->
+  <ellipse cx="100" cy="140" rx="20" ry="15" fill="#1a1a1a"/>
+  <ellipse cx="100" cy="137" rx="8" ry="4" fill="#444"/>
+  <!-- Tongue -->
+  <ellipse cx="100" cy="170" rx="15" ry="25" fill="#ff6b6b"/>
+</svg>
